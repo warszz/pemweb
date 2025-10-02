@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tugas 1 html</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+    header, footer {
+      background-color: #eee;
+      padding: 15px;
+      text-align: center;
+    }
+    main {
+      display: flex;
+      gap: 20px;
+    }
+    section {
+      flex: 2;
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 15px;
+    }
+    article {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      background-color: #fdfdfd;
+    }
+    aside {
+      flex: 1;
+      background: #fafafa;
+      border: 1px solid #ddd;
+      padding: 15px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 20px;
+    }
+    th, td {
+      border: 1px solid #666;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background-color: #ddd;
+    }
+    caption {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Website Berita</h1>
+    <p>belajar html</p>
+  </header>
+
+  <main>
+    <!-- Section = 1 rubrik atau topik -->
+    <section>
+      <h2>Berita Teknologi</h2>
+      
+      <!-- Article = satu berita mandiri -->
+      <article>
+        <h3>Peluncuran Smartphone Baru</h3>
+        <p>Hari ini sebuah perusahaan besar meluncurkan smartphone terbaru
+           dengan fitur kamera canggih dan baterai tahan lama.</p>
+      </article>
+
+      <article>
+        <h3>Perkembangan AI di Indonesia</h3>
+        <p>Startup lokal mulai mengembangkan teknologi Artificial Intelligence
+           untuk membantu sektor kesehatan dan pendidikan.</p>
+      </article>
+
+      <!-- Table contoh -->
+      <h2>Daftar Penulis Artikel</h2>
+      <table>
+        <caption>Informasi Penulis</caption>
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>Bidang</th>
+            <th>Jumlah Artikel</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Andi</td>
+            <td>Teknologi</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Budi</td>
+            <td>AI & Data</td>
+            <td>3</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Total Penulis: 2</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- Aside = info tambahan -->
+    <aside>
+      <h3>Artikel Terkait</h3>
+      <ul>
+        <li><a href="#">Tips Memilih Gadget</a></li>
+        <li><a href="#">Belajar HTML untuk Pemula</a></li>
+        <li><a href="#">Tren Teknologi 2025</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Website Belajar HTML</p>
+  </footer>
+
+</body>
+</html>
